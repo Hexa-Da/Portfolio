@@ -317,13 +317,16 @@ section h2 {
 .card-title-group h3 {
     font-size: 1.1rem;
     font-weight: 600;
-    margin-bottom: 0.25rem;
     color: var(--text-primary);
 }
 
 .card-title-group .date {
     font-size: 0.85rem;
     color: var(--text-secondary);
+}
+
+.card-title-group .card-description {
+    margin-bottom: 0;
 }
 
 .card-title-project {
